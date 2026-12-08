@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nietullaotebaev2025_sv.twa",
+        "sha256_cert_fingerprints": ["CA:14:C1:47:7E:7D:0E:B1:FE:1D:FE:1A:32:2A:3C:8E:08:42:F4:8E:A8:1C:34:D3:4D:8A:97:84:61:28:33:2A"]
+      }
+    }]
 
